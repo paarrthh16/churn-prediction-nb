@@ -1,0 +1,25 @@
+# Ignore dataset files
+*.csv
+*.zip
+*.tar
+*.gz
+*.xlsx
+*.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environment folders
+env/
+venv/
+.venv/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
